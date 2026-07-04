@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: olivejoseph1/devops-build-dev:latest
+    container_name: devops-app
+    ports:
+      - "80:80"
+    restart: unless-stopped
